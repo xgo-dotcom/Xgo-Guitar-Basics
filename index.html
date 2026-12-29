@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo Guitar Basics — v1000.0</title>
+<!-- icon embedded as base64 data URI so single-file preview shows it; icon.webp kept in package -->
+<link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+<style>
+*{box-sizing:border-box}
+:root{--accent:#f5b04c;--bg:#120b06;--panel:#241708;--panel2:#33200d;--line:#6b4a22;--text:#fff8ec;--muted:#e8cfab;--warn:#fbbf24;--good:#34d399;--violet:#a78bfa;--cyan:#67e8f9}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:.015em;-webkit-font-smoothing:antialiased;padding-left:68px;background:radial-gradient(900px 500px at 85% -10%,rgba(217,119,6,.35),transparent 60%),radial-gradient(700px 420px at 0% 0%,rgba(124,58,237,.22),transparent 55%),var(--bg)}
+nav.rail{position:fixed;left:0;top:0;width:60px;height:100dvh;background:#160e05;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;padding:10px 6px;overflow-y:auto;scrollbar-width:thin;z-index:10;perspective:520px}
+nav.rail button{position:relative;min-height:52px;flex:0 0 auto;transform-style:preserve-3d;color:#fff8ec;text-shadow:0 1px 3px rgba(0,0,10,.9);border:1px solid rgba(167,139,250,.55);border-radius:10px;padding:8px 2px;cursor:pointer;font:inherit;font-size:11.5px;font-weight:700;line-height:1.3;display:flex;flex-direction:column;align-items:center;gap:3px;background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 16%,#fde68a 50%,transparent 51%),radial-gradient(1.2px 1.2px at 64% 78%,#fbcfe8 50%,transparent 51%),radial-gradient(ellipse 90% 70% at 15% 0%,rgba(168,85,247,.42),transparent 60%),radial-gradient(ellipse 90% 75% at 100% 100%,rgba(245,176,76,.32),transparent 62%),linear-gradient(150deg,#2a1608,#3a2410 45%,#140b04);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(10,4,0,.9),inset 0 0 14px rgba(217,119,6,.35),0 3px 0 rgba(10,4,0,.95),0 7px 14px rgba(0,0,0,.5);transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards;touch-action:manipulation}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) translateZ(-35px) rotateX(-58deg) scale(.78)}60%{opacity:1;transform:translateY(-4px) translateZ(26px) rotateX(9deg) scale(1.07)}to{opacity:1;transform:none}}
+nav.rail button .ic{font-size:20px;line-height:1;transform:translateZ(18px);filter:drop-shadow(0 0 6px rgba(245,176,76,.85))}
+@media(hover:hover){nav.rail button:hover{transform:translateY(-3px) translateZ(24px) rotateX(7deg) rotateY(-7deg) scale(1.06);border-color:var(--accent);box-shadow:0 6px 0 rgba(10,4,0,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(168,85,247,.65)}}
+nav.rail button:active{transform:translateY(2px) scale(.96)}
+nav.rail button.on{border-color:var(--accent);transform:translateY(-2px) translateZ(18px) scale(1.04);box-shadow:0 5px 0 rgba(10,4,0,.95),0 12px 20px rgba(0,0,0,.55),0 0 24px rgba(245,176,76,.75)}
+nav.rail button.on::after{content:"";position:absolute;inset:3px -3px;border:1.5px solid rgba(245,176,76,.85);border-radius:50%;transform:rotate(-16deg) scaleY(.62);pointer-events:none;background:radial-gradient(circle 4px at 88% 18%,#fde68a 0 55%,transparent 72%);animation:orbitRing 3.2s ease-in-out infinite}
+@keyframes orbitRing{0%,100%{transform:rotate(-16deg) scaleY(.62)}50%{transform:rotate(-11deg) scaleY(.68)}}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{max-width:980px;margin:0 auto;padding:16px 14px 40px}
+header.top{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px;background:radial-gradient(560px 240px at 88% -30%,rgba(245,176,76,.32),transparent 62%),linear-gradient(160deg,#3a2410,var(--panel));box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.brand{position:relative;isolation:isolate;min-height:300px;perspective:900px;display:flex;flex-direction:column;justify-content:flex-end}
+.brand .xgo-watermark{position:absolute;z-index:0;left:50%;top:-16px;width:clamp(250px,68vw,390px);height:clamp(250px,68vw,390px);object-fit:cover;border-radius:50%;opacity:.30;pointer-events:none;transform:translateX(-50%);filter:saturate(1.3) brightness(1.12) drop-shadow(0 26px 28px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(245,176,76,.5));-webkit-mask-image:radial-gradient(circle,#000 54%,transparent 81%);mask-image:radial-gradient(circle,#000 54%,transparent 81%);animation:wmFloat 8s ease-in-out infinite}
+@keyframes wmFloat{0%,100%{transform:translateX(-50%) rotateX(10deg) rotateY(-13deg)}50%{transform:translateX(-51%) translateY(-12px) rotateX(4deg) rotateY(10deg) scale(1.03)}}
+.brand>div{position:relative;z-index:2}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;text-shadow:0 1px 8px #000}
+h1{font-size:clamp(30px,7vw,52px);margin:4px 0 6px;line-height:1.08;text-transform:uppercase;background:linear-gradient(92deg,#fff 8%,#fde68a 38%,var(--accent) 62%,#fb923c 105%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 12px rgba(245,176,76,.35))}
+h2{font-size:clamp(20px,4.5vw,27px);margin:0 0 10px}h3{font-size:17.5px;margin:14px 0 8px}
+.sub{color:#fdf0d5;margin:0;text-shadow:0 1px 10px rgba(20,10,0,.95)}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;margin:10px 6px 0 0;position:relative;z-index:2;background:rgba(20,10,0,.55)}
+.badge.price{border-color:var(--warn);color:var(--warn)}
+.page{display:none}.page.on{display:block}
+.card{background:linear-gradient(155deg,rgba(58,36,16,.96),rgba(28,17,7,.96) 58%);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 16px 36px rgba(0,0,0,.5),inset 0 1px 0 rgba(253,230,138,.18)}
+.card p,.card li{color:#fdf0d5}.muted{color:var(--muted);line-height:1.55}
+.honest{border:1px solid var(--warn);color:#fde68a;background:rgba(251,191,36,.08);border-radius:10px;padding:12px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button.act{background:linear-gradient(180deg,#fde68a,var(--accent));color:#331c02;border:0;border-radius:9px;padding:11px 14px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #92400e,0 8px 16px rgba(0,0,0,.4)}
+button.act:active{transform:translateY(2px)}
+button.ghost{background:rgba(20,10,0,.6);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px 14px;font:inherit;font-weight:700;cursor:pointer}
+button.ghost.on{border-color:var(--accent);color:var(--accent);box-shadow:0 0 14px rgba(245,176,76,.35)}
+input[type=text],input[type=date],input[type=number],select,textarea{background:#1c1105;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit;width:100%}
+input[type=range]{width:100%;accent-color:var(--accent);height:36px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent);flex:0 0 auto}
+label{display:block;color:var(--muted);font-size:13px;margin:10px 0 4px;font-weight:700}
+figure.xgo-diagram{margin:0 0 12px;border:1px solid rgba(245,176,76,.45);border-radius:14px;padding:14px;background:rgba(28,17,7,.85)}
+figure.xgo-diagram svg{width:100%;height:auto;display:block}
+figure.xgo-diagram figcaption{color:var(--muted);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px;background:linear-gradient(145deg,rgba(245,176,76,.14),rgba(40,24,10,.92));text-align:left;color:var(--text);font:inherit;cursor:pointer}
+.tile b{color:#fff;display:block}.tile span{color:var(--muted);display:block;margin-top:4px;font-size:13.5px}
+.tile.on{border-color:var(--accent);box-shadow:0 0 16px rgba(245,176,76,.4)}
+.detail{border:1px dashed rgba(245,176,76,.55);border-radius:12px;padding:14px;margin:12px 0;background:rgba(34,20,8,.8)}
+.detail h3{margin-top:0;color:var(--accent)}
+.big{font-size:clamp(30px,8vw,48px);font-weight:800;color:var(--accent);text-shadow:0 0 22px rgba(245,176,76,.5);overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:19px;color:var(--accent);overflow-wrap:anywhere}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.bar{height:14px;background:#1c1105;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#fb923c,var(--accent));width:0;transition:width .3s}
+.chordgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}
+.chordcard{border:1px solid var(--line);border-radius:12px;padding:10px;background:linear-gradient(145deg,rgba(245,176,76,.12),rgba(40,24,10,.92));color:var(--text);font:inherit;cursor:pointer;text-align:center}
+.chordcard b{font-size:20px;color:var(--accent);display:block}
+.chordcard span{color:var(--muted);font-size:13px;display:block}
+.chordcard svg{width:110px;max-width:100%;height:auto}
+.chordcard.on{border-color:var(--accent);box-shadow:0 0 16px rgba(245,176,76,.45)}
+.stringrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:12px 0}
+.beats{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.beat{min-width:44px;text-align:center;border:1px solid var(--line);border-radius:9px;padding:7px 4px;background:rgba(20,10,0,.55)}
+.beat b{display:block;font-size:19px;color:var(--accent)}.beat span{font-size:11.5px;color:var(--muted)}
+.beat.miss b{color:var(--muted)}
+.checkitem{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:8px;cursor:pointer}
+.checkitem span{color:#fdf0d5}
+.beatdot{width:26px;height:26px;border-radius:50%;border:2px solid var(--accent);display:inline-block;vertical-align:middle;margin-right:10px;background:transparent;transition:background .08s}
+.beatdot.flash{background:var(--accent);box-shadow:0 0 18px rgba(245,176,76,.8)}
+.logitem{border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:8px}
+ol.steps{line-height:1.7;padding-left:22px}
+footer{color:var(--muted);font-size:13px;line-height:1.6;padding:8px 2px}
+@media(max-width:640px){body{font-size:15px}.brand{min-height:320px}.brand .xgo-watermark{width:min(330px,86vw);height:min(330px,86vw);opacity:.27}}
+@media(prefers-reduced-motion:reduce){nav.rail button,.brand .xgo-watermark{animation:none!important;transition:none!important}.bar i{transition:none}}
+</style></head><body>
+<nav class="rail" aria-label="Sections">
+<button data-page="guide" class="on"><span class="ic">🎸</span>Guide</button>
+<button data-page="tuning"><span class="ic">🎵</span>Tuning</button>
+<button data-page="chords"><span class="ic">🤟</span>Chords</button>
+<button data-page="strumming"><span class="ic">👋</span>Strum</button>
+<button data-page="practice"><span class="ic">⏱️</span>Practice</button>
+<button data-page="care"><span class="ic">🖐️</span>Care</button>
+<button data-page="quiz"><span class="ic">🧠</span>Quiz</button>
+<button data-page="help"><span class="ic">❓</span>Help</button>
+</nav>
+<main>
+<header class="top"><div class="brand">
+<img class="xgo-watermark" src="data:image/webp;base64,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" aria-hidden="true" alt="" title="AI-generated illustration — acoustic guitar, not a photograph">
+<div><div class="kicker">Beginner learning aid · No microphone</div>
+<h1>Xgo Guitar<br>Basics</h1>
+<p class="sub">Your first steps on guitar: tune up with reference tones, learn 8 beginner open chords with clear diagrams, strum in time, and build a practice habit that sticks.</p>
+<span class="badge">v1000.0</span><span class="badge price">Subscription: A$20/month</span><span class="badge">Learning aid — not a teacher</span>
+</div></div><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
+
+<div class="honest"><b>Honest limits — read this first:</b> This is a <b>learning aid only</b> — not a teacher, course or guarantee you will learn at any speed. The tuning and chord sounds are <b>synthesised reference tones</b> made by your browser when you tap; the app does <b>not</b> listen through your microphone and cannot tell whether your guitar is in tune. Keep the volume comfortable to protect your hearing, and <b>stop and rest if you feel pain, numbness or tingling</b> — fingertip tenderness is normal at first, sharp pain is not.</div>
+
+<section class="page on" id="page-guide">
+<figure class="xgo-diagram" aria-label="How Guitar Basics works diagram"><h3>🎸 How it works — picture guide</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Tune the strings, Learn 8 chords, Strum in time, Practise and log"><title>Guitar Basics step flow</title>
+<text x="320" y="30" text-anchor="middle" fill="#fde68a" font-size="17" font-weight="bold">Learning guitar basics: 4 easy steps</text>
+<g><rect x="10" y="55" width="140" height="86" rx="16" fill="#3a2410" stroke="#f5b04c" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#92400e"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#fff8ec" font-size="14" font-weight="bold">Tune the strings</text></g>
+<text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="170" y="55" width="140" height="86" rx="16" fill="#3a2410" stroke="#f5b04c" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#92400e"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#fff8ec" font-size="14" font-weight="bold">Learn 8 chords</text></g>
+<text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="330" y="55" width="140" height="86" rx="16" fill="#3a2410" stroke="#f5b04c" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#92400e"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#fff8ec" font-size="14" font-weight="bold">Strum in time</text></g>
+<text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="490" y="55" width="140" height="86" rx="16" fill="#3a2410" stroke="#f5b04c" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#92400e"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#fff8ec" font-size="14" font-weight="bold">Practise &amp; log</text></g>
+</svg>
+<figcaption>Honest caption: this diagram shows how to use the app — the sounds are synthesised reference tones, not recordings of a real guitar, and the header icon is an AI-generated illustration, not a photograph.</figcaption></figure>
+
+<div class="card"><h2>Start here</h2>
+<p>Almost every beginner song uses a handful of <b>open chords</b> — chords that use some open (unfingered) strings near the nut. Learn these 8, keep a steady strum, and you can play along with a huge number of songs. Short, regular practice beats one long session: <b>10–15 minutes most days</b> is a great start.</p>
+<div class="grid">
+<button class="tile" data-goto="tuning"><b>🎵 Tuning</b><span>Standard E A D G B E reference tones</span></button>
+<button class="tile" data-goto="chords"><b>🤟 8 open chords</b><span>Diagrams you can tap to hear</span></button>
+<button class="tile" data-goto="strumming"><b>👋 Strumming</b><span>Down/up patterns with counts</span></button>
+<button class="tile" data-goto="practice"><b>⏱️ Practice tools</b><span>Metronome, timer, drills, log</span></button>
+<button class="tile" data-goto="care"><b>🖐️ Fingers &amp; care</b><span>Posture, sore fingertips, storage</span></button>
+<button class="tile" data-goto="quiz"><b>🧠 Guitar quiz</b><span>8 questions, instant feedback</span></button>
+</div>
+<div class="stats">
+<div class="stat"><b>6</b><span>strings</span></div>
+<div class="stat"><b>8</b><span>beginner chords</span></div>
+<div class="stat"><b>4</b><span>strumming patterns</span></div>
+<div class="stat"><b>10–15 min</b><span>daily practice start</span></div>
+</div></div>
+
+<div class="card"><h2>Parts of the guitar</h2>
+<figure class="xgo-diagram" aria-label="Parts of an acoustic guitar diagram"><h3>Labelled diagram — acoustic guitar</h3>
+<svg viewBox="0 0 640 400" role="img" aria-label="Labelled parts of an acoustic guitar: headstock, tuning pegs, nut, neck, fretboard, frets, strings, body, sound hole, bridge and saddle"><title>Parts of an acoustic guitar</title>
+<path d="M70 168 L118 150 L150 158 L150 196 L118 204 L70 196 Z" fill="#7c4a21" stroke="#f5b04c" stroke-width="2"/>
+<circle cx="92" cy="158" r="7" fill="#d6b48a"/><circle cx="112" cy="153" r="7" fill="#d6b48a"/><circle cx="132" cy="155" r="7" fill="#d6b48a"/>
+<circle cx="92" cy="198" r="7" fill="#d6b48a"/><circle cx="112" cy="203" r="7" fill="#d6b48a"/><circle cx="132" cy="201" r="7" fill="#d6b48a"/>
+<rect x="150" y="156" width="230" height="44" fill="#3b2413" stroke="#f5b04c" stroke-width="2"/>
+<rect x="150" y="154" width="7" height="48" fill="#f5ead2"/>
+<g stroke="#c9a86a" stroke-width="2"><line x1="185" y1="156" x2="185" y2="200"/><line x1="218" y1="156" x2="218" y2="200"/><line x1="249" y1="156" x2="249" y2="200"/><line x1="278" y1="156" x2="278" y2="200"/><line x1="305" y1="156" x2="305" y2="200"/><line x1="330" y1="156" x2="330" y2="200"/><line x1="353" y1="156" x2="353" y2="200"/></g>
+<g fill="#f5ead2"><circle cx="233" cy="178" r="4"/><circle cx="263" cy="178" r="4"/><circle cx="291" cy="178" r="4"/><circle cx="317" cy="178" r="4"/></g>
+<path d="M380 128 C420 96 486 96 516 140 C540 176 536 196 552 224 C584 282 548 356 470 360 C392 364 348 300 366 238 C376 202 356 162 380 128 Z" fill="#b97a3e" stroke="#f5b04c" stroke-width="2"/>
+<circle cx="452" cy="212" r="42" fill="#1c1105" stroke="#7c4a21" stroke-width="8"/>
+<rect x="486" y="252" width="66" height="18" rx="5" fill="#3b2413" transform="rotate(90 519 261)"/>
+<rect x="510" y="232" width="7" height="58" fill="#f5ead2"/>
+<g stroke="#e8dcc0" stroke-width="1.6"><line x1="112" y1="162" x2="514" y2="238"/><line x1="112" y1="170" x2="514" y2="247"/><line x1="112" y1="178" x2="514" y2="256"/><line x1="112" y1="186" x2="514" y2="265"/><line x1="112" y1="194" x2="514" y2="274"/></g>
+<g fill="#fde68a" font-size="14.5" font-weight="bold">
+<text x="46" y="120">Headstock</text><text x="120" y="86">Tuning pegs</text><text x="196" y="120">Nut</text>
+<text x="252" y="86">Fretboard &amp; frets</text><text x="300" y="252">Neck</text><text x="420" y="70">Body</text>
+<text x="386" y="330">Sound hole</text><text x="540" y="330">Bridge</text><text x="556" y="216">Saddle</text>
+<text x="180" y="330">Strings (6)</text></g>
+<g stroke="#f5b04c" stroke-width="1.4">
+<line x1="96" y1="126" x2="98" y2="162"/><line x1="140" y1="92" x2="120" y2="146"/><line x1="200" y1="126" x2="155" y2="152"/>
+<line x1="300" y1="92" x2="280" y2="152"/><line x1="316" y1="244" x2="300" y2="204"/><line x1="452" y1="76" x2="472" y2="118"/>
+<line x1="442" y1="322" x2="452" y2="258"/><line x1="548" y1="322" x2="524" y2="276"/><line x1="556" y1="222" x2="520" y2="240"/>
+<line x1="240" y1="322" x2="280" y2="196"/></g>
+<text x="320" y="390" text-anchor="middle" fill="#e8cfab" font-size="13">Simplified diagram — shapes vary between guitars; electric guitars have pickups instead of a sound hole.</text>
+</svg>
+<figcaption>Key parts: you turn the <b>tuning pegs</b> to tune, press strings on the <b>fretboard</b> between the metal <b>frets</b>, and strum over the <b>sound hole</b>. The <b>nut</b> and <b>saddle</b> are the two ends the strings vibrate between.</figcaption></figure>
+<ul>
+<li><b>String numbers:</b> the thinnest string is the <b>1st string</b> (high E); the thickest is the <b>6th string</b> (low E). Chord diagrams in this app run 6th → 1st, left to right.</li>
+<li><b>Frets:</b> numbered from the nut — fret 1 is closest to the headstock. Press just behind the fret wire, not on top of it.</li>
+<li><b>Reading a chord diagram:</b> vertical lines are strings, horizontal lines are frets, the thick line at the top is the nut. <b>○</b> means play the string open, <b>✕</b> means don't strum that string, and a numbered dot shows which finger to use (1 = index, 2 = middle, 3 = ring, 4 = pinky).</li>
+</ul>
+<button class="act" data-goto="tuning">Step 1: tune up ›</button></div>
+
+<div class="card"><h2>A gentle first week</h2>
+<ol class="steps">
+<li><b>Days 1–2:</b> tune up, learn Em and E, strum slow down-strokes and listen for clean notes.</li>
+<li><b>Days 3–4:</b> add Am and A; practise Em ↔ Am changes with the drill counter.</li>
+<li><b>Days 5–6:</b> add D and G, then C and Dm; try the down-up strumming pattern slowly.</li>
+<li><b>Day 7:</b> pick a simple song using two or three of these chords and play along slowly. Log it!</li>
+</ol>
+<p class="muted">Everyone's fingers feel clumsy at first. Clean, slow and relaxed beats fast and buzzy — speed comes from accuracy repeated.</p></div>
+</section>
+
+<section class="page" id="page-tuning">
+<div class="card"><h2>🎵 Tuning — standard E A D G B E</h2>
+<p>Standard tuning, thickest string to thinnest, is <b>E A D G B E</b>. A memory aid: “<b>E</b>ddie <b>A</b>te <b>D</b>ynamite, <b>G</b>ood <b>B</b>ye <b>E</b>ddie.” Tap a string to hear its <b>reference tone</b>, then pluck your guitar string and turn its tuning peg slowly until the pitches match.</p>
+<div class="honest"><b>Reference tone only — not a tuner.</b> These are synthesised tones your browser makes when you tap. This app has <b>no microphone access</b>, does not listen to your guitar, and cannot tell you if you are sharp or flat. For precise tuning, a clip-on tuner or a tuner app that uses the microphone is more accurate. Keep volume comfortable.</div>
+<div class="stringrow" id="stringRow"></div>
+<p class="muted" id="tuneMsg">Tap a string above to hear its reference tone.</p>
+<div class="row">
+<button class="act" id="playAllStrings">▶ Play all 6 strings (6th → 1st)</button>
+<button class="ghost" id="stopSound">⏹ Stop sound</button>
+</div>
+<h3>Tuning tips</h3>
+<ul>
+<li><b>Always tune up to the note:</b> if a string is sharp (too high), loosen it below the target, then tighten up to pitch. This helps it stay in tune.</li>
+<li>Turn pegs in <b>small movements</b> and keep plucking — a little turn goes a long way, especially on the thin strings.</li>
+<li>New strings stretch and go flat often for the first days. That is normal; just retune.</li>
+<li>If a string feels extremely tight or creaks, stop — you may be tuning the wrong peg or an octave too high. Loosen it and start again, or ask a guitar shop for help.</li>
+<li>Tune <b>every time</b> you pick the guitar up. Playing in tune trains your ear.</li>
+</ul>
+<button class="act" data-goto="chords">Step 2: learn the chords ›</button></div>
+</section>
+
+<section class="page" id="page-chords">
+<div class="card"><h2>🤟 8 beginner open chords</h2>
+<p>Tap a chord to see its diagram up close, then tap <b>Hear it strummed</b> to hear a synthesised strum of its notes. Diagrams run <b>6th string → 1st string</b> (thickest to thinnest), the thick line is the nut, ○ = open string, ✕ = don't strum, and the number in each dot is the finger (1 index, 2 middle, 3 ring).</p>
+<div class="chordgrid" id="chordGrid"></div>
+<div class="detail" id="chordDetail"></div>
+<p class="muted">Strummed sounds are synthesised reference tones, not a recording of a real guitar — use them to check the notes ring in the right order, then match them on your own guitar by ear.</p>
+<button class="act" data-goto="strumming">Step 3: strumming patterns ›</button></div>
+</section>
+
+<section class="page" id="page-strumming">
+<div class="card"><h2>👋 Strumming patterns</h2>
+<p><b>D</b> = down-strum (toward the floor), <b>U</b> = up-strum, <b>–</b> = keep your hand moving but miss the strings. Counts: numbers are the main beats, “&amp;” is halfway between beats. Keep your strumming hand moving like a pendulum — down on the numbers, up on the “&amp;”s — even when you miss the strings. Tap <b>Hear pattern</b> for a slow synthesised demo on an Em chord.</p>
+<div id="patternList"></div>
+<p class="muted" id="patternMsg">Demo tempo follows the metronome BPM on the Practice page (starts at 80 BPM).</p>
+<h3>Strumming tips</h3>
+<ul>
+<li>Start <b>slower than feels natural</b> and count out loud: “1 and 2 and 3 and 4 and.”</li>
+<li>Brush across the strings with relaxed fingers or a pick held loosely — digging in sounds harsh and tires your hand.</li>
+<li>On up-strums, catch mainly the thinner strings; that is normal and sounds right.</li>
+<li>If chord changes lag behind, keep the strumming hand going and let the chord catch up. Rhythm first, perfection later.</li>
+</ul>
+<button class="act" data-goto="practice">Step 4: practise in time ›</button></div>
+</section>
+
+<section class="page" id="page-practice">
+<div class="card"><h2>⏱️ Metronome</h2>
+<p>A steady click to practise against. <b>BPM</b> = beats per minute. The first beat of each bar is accented (higher click). Sound is synthesised by your browser — keep the volume comfortable, especially with headphones.</p>
+<label for="bpmRange">Tempo: <b id="bpmVal">80 BPM</b></label>
+<input type="range" id="bpmRange" min="40" max="160" step="1" value="80">
+<div class="row">
+<button class="ghost" data-bpm="60">60 slow</button>
+<button class="ghost" data-bpm="80">80 steady</button>
+<button class="ghost" data-bpm="100">100 upbeat</button>
+<button class="ghost" data-bpm="120">120 brisk</button>
+<label for="beatsPerBar" style="margin:0">Beats per bar</label>
+<select id="beatsPerBar" style="width:auto"><option value="4" selected>4/4</option><option value="3">3/4 (waltz)</option><option value="2">2/4</option></select>
+</div>
+<p><span class="beatdot" id="beatDot" aria-hidden="true"></span><b id="beatLabel">Metronome stopped</b></p>
+<div class="row">
+<button class="act" id="metroToggle">▶ Start metronome</button>
+<button class="ghost" id="tapTempo">Tap tempo</button>
+</div>
+<p class="muted" id="metroMsg">Tip: start a new chord change at 60 BPM or slower. Only speed up when it is clean.</p></div>
+
+<div class="card"><h2>🕐 Practice timer</h2>
+<p>Pick a session length, press start, and just play until it finishes. Short and often wins.</p>
+<div class="big" id="timerDisplay">10:00</div>
+<div class="bar"><i id="timerBar"></i></div>
+<div class="row">
+<button class="ghost" data-mins="5">5 min</button>
+<button class="ghost" data-mins="10">10 min</button>
+<button class="ghost" data-mins="15">15 min</button>
+<button class="ghost" data-mins="20">20 min</button>
+</div>
+<div class="row" style="margin-top:8px">
+<button class="act" id="timerToggle">▶ Start timer</button>
+<button class="ghost" id="timerReset">Reset</button>
+</div>
+<p class="muted" id="timerMsg">Timer ready.</p></div>
+
+<div class="card"><h2>🔁 Chord-change drill</h2>
+<p>Pick two chords, start the 60-second drill, and tap <b>+1 change</b> every time you swap cleanly between them. Count clean changes only — buzzing or muted strings don't count. Rest your hand between rounds.</p>
+<div class="row">
+<label for="drillA" style="margin:0">Chord A</label><select id="drillA" style="width:auto"></select>
+<label for="drillB" style="margin:0">Chord B</label><select id="drillB" style="width:auto"></select>
+</div>
+<div class="stats">
+<div class="stat"><b id="drillCount">0</b><span>clean changes</span></div>
+<div class="stat"><b id="drillTime">60</b><span>seconds left</span></div>
+<div class="stat"><b id="drillBest">—</b><span>best this visit</span></div>
+</div>
+<div class="row" style="margin-top:10px">
+<button class="act" id="drillStart">▶ Start 60-second drill</button>
+<button class="act" id="drillTap">+1 change</button>
+<button class="ghost" id="drillReset">Reset count</button>
+</div>
+<p class="muted" id="drillMsg">Choose two chords and press start. Em ↔ Am is a friendly first pair.</p></div>
+
+<div class="card"><h2>✅ Session checklist</h2>
+<p>Tick things off as you do them — a balanced session in about 10–15 minutes.</p>
+<div id="checkList"></div>
+<div class="bar"><i id="checkBar"></i></div>
+<p class="muted" id="checkMsg">0 of 6 done.</p>
+<button class="ghost" id="checkReset">Clear checklist</button></div>
+
+<div class="card"><h2>📓 Practice log</h2>
+<p>Log each session. Entries are saved in <b>localStorage in this browser only</b> — no account, no tracking, nothing is sent anywhere.</p>
+<label for="logDate">Date</label><input type="date" id="logDate">
+<label for="logMins">Minutes practised</label><input type="number" id="logMins" min="1" max="600" placeholder="e.g. 12">
+<label for="logFocus">Focus</label>
+<select id="logFocus"><option>Chords</option><option>Chord changes</option><option>Strumming</option><option>Song practice</option><option>Tuning &amp; basics</option><option>Other</option></select>
+<label for="logNotes">Notes (optional)</label><textarea id="logNotes" rows="2" placeholder="e.g. Em to Am cleaner today, G still buzzy"></textarea>
+<div class="row" style="margin-top:10px">
+<button class="act" id="logAdd">Add to log</button>
+<button class="ghost" id="logExport">Export JSON</button>
+<button class="ghost" id="logCopy">Copy log</button>
+<button class="ghost" id="logClear">Clear all</button>
+</div>
+<p class="muted" id="logMsg"></p>
+<div class="stats">
+<div class="stat"><b id="logTotal">0</b><span>sessions</span></div>
+<div class="stat"><b id="logMinutes">0</b><span>total minutes</span></div>
+<div class="stat"><b id="logWeek">0</b><span>minutes last 7 days</span></div>
+</div>
+<div id="logList" style="margin-top:12px"></div></div>
+</section>
+
+<section class="page" id="page-care">
+<div class="card"><h2>🖐️ Fingers, posture &amp; guitar care</h2>
+<h3>Posture that helps</h3>
+<ul>
+<li>Sit tall with both feet flat; rest the guitar body on your strumming-side leg (right leg for most right-handed players) with the neck angled slightly up.</li>
+<li>Keep your fretting thumb behind the neck, roughly opposite your middle finger — not hooked over the top while learning chords.</li>
+<li>Curve your fingers so you press with the <b>fingertips</b>, just behind the fret. Flat fingers mute neighbouring strings.</li>
+<li>Relax your shoulders and strumming wrist. Tension is the enemy of speed and comfort.</li>
+</ul>
+<h3>Sore fingertips — what's normal</h3>
+<ul>
+<li><b>Normal:</b> fingertip tenderness for the first week or two while calluses form. Shorter, more frequent sessions help more than pushing through.</li>
+<li>Keep fretting-hand nails short so fingertips can press cleanly.</li>
+<li>Press only as hard as needed for a clean note — squeezing harder doesn't sound better and tires your hand.</li>
+<li><b>Stop and rest</b> if you feel sharp pain, numbness, tingling or joint pain. If pain persists, see a health professional. This app is not medical advice.</li>
+</ul>
+<h3>Changing strings (general guide)</h3>
+<ul>
+<li>Change <b>one string at a time</b> so tension stays on the neck and you can copy how the old string was wound.</li>
+<li>Match the type your guitar needs — steel strings for most acoustic/electric guitars, nylon for classical guitars. Never put steel strings on a classical guitar; the extra tension can damage it.</li>
+<li>Loosen the old string fully before removing it, thread the new one, leave a little slack, and wind neatly down the tuning post.</li>
+<li>Bring it up to pitch slowly, gently stretch the string away from the fretboard, and retune. Repeat a few times.</li>
+<li>Trim excess string ends and dispose of old strings safely — sharp ends can prick fingers and paws.</li>
+<li>Not confident? A guitar shop will change strings and check the setup for a modest fee. That is money well spent on a first guitar.</li>
+</ul>
+<h3>Storage &amp; care</h3>
+<ul>
+<li>Store the guitar in its case or on a stand away from direct sun, heaters and air-conditioning vents.</li>
+<li>Solid-wood acoustics are happiest around <b>40–55% relative humidity</b>. Very dry or very damp air can crack wood or swell it over time.</li>
+<li>Wipe strings and fretboard with a dry soft cloth after playing; skin oils shorten string life.</li>
+<li>Never leave a guitar in a hot car — heat can soften glue joints and warp wood.</li>
+</ul>
+<div class="row">
+<button class="act" data-goto="practice">Back to practice</button>
+<button class="ghost" data-goto="quiz">Try the quiz</button>
+</div></div>
+</section>
+
+<section class="page" id="page-quiz">
+<div class="card"><h2>🧠 Guitar basics quiz</h2>
+<p>8 questions with instant feedback. No pressure — it just checks the ideas stuck.</p>
+<div id="quizBox"></div>
+<div class="row">
+<button class="act" id="quizRestart">Restart quiz</button>
+<span class="muted" id="quizScore">Score: 0 / 8</span>
+</div></div>
+</section>
+
+<section class="page" id="page-help">
+<div class="card"><h2>❓ Help &amp; honest limits</h2>
+<h3>How to use this app</h3>
+<ol class="steps">
+<li><b>Tune the strings</b> against the reference tones (E A D G B E).</li>
+<li><b>Learn the 8 chords</b> — tap each diagram to hear a synthesised strum.</li>
+<li><b>Strum in time</b> with the down/up patterns and counts.</li>
+<li><b>Practise &amp; log</b> — metronome, timer, chord-change drill, checklist and practice log.</li>
+</ol>
+<p class="muted">The labelled picture guide and parts diagram are on the Guide page. Use the left icon rail to switch pages; everything works offline in this single file.</p>
+<h3>Honest limits</h3>
+<ul>
+<li><b>Learning aid only</b> — not a teacher, course or guarantee of progress. A real teacher can see and correct things an app cannot.</li>
+<li>Tuning, chord and pattern sounds are <b>synthesised reference tones</b>, not recordings of a real guitar.</li>
+<li><b>No microphone listening:</b> the app never accesses your microphone and cannot hear your playing or judge your tuning. It makes no network calls and has no account or tracking.</li>
+<li>Keep volume comfortable to protect your hearing, especially with headphones.</li>
+<li>Fingertip tenderness while calluses form is normal; <b>stop if you feel pain, numbness or tingling</b> and seek professional advice if it persists. This is not medical advice.</li>
+<li>String-changing and storage notes are general guidance — follow your guitar maker's instructions, and use a guitar shop for repairs or setup work.</li>
+<li>Privacy: your practice log stays in localStorage on this device. Export or copy it if you want a backup.</li>
+<li>The header icon is an <b>AI-generated illustration — not a photograph</b>.</li>
+</ul>
+<div class="row">
+<button class="act" data-goto="guide">Back to Guide</button>
+<button class="ghost" data-goto="tuning">Tuning tones</button>
+<button class="ghost" data-goto="practice">Practice tools</button>
+</div></div>
+</section>
+
+<footer>© 2026 Joel Garland / Xgo — All Rights Reserved. Xgo Guitar Basics v1000.0 · Subscription: A$20/month · By Joel Garland. Learning aid only — synthesised reference tones, no microphone listening, not a teacher. Ask first before coding, pull request only, at least one approval from moelzy, moelzy merges.</footer>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function showPage(p){$$(".page").forEach(x=>x.classList.toggle("on",x.id==="page-"+p));
+$$("nav.rail button").forEach(b=>b.classList.toggle("on",b.dataset.page===p));window.scrollTo({top:0});}
+$$("nav.rail button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$$("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
+
+/* ---- audio: synthesised reference tones, created only on user tap ---- */
+let AC=null,master=null,liveNodes=[];
+function ensureAudio(){
+  if(!AC){const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)return null;
+    AC=new Ctx();master=AC.createGain();master.gain.value=0.16;
+    const comp=AC.createDynamicsCompressor();master.connect(comp);comp.connect(AC.destination);}
+  if(AC.state==="suspended")AC.resume();
+  return AC;
+}
+function playTone(freq,delay,dur,peak){
+  const ac=ensureAudio();if(!ac)return;
+  const t=ac.currentTime+(delay||0);
+  const osc=ac.createOscillator(),osc2=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter();
+  osc.type="triangle";osc.frequency.value=freq;
+  osc2.type="sine";osc2.frequency.value=freq*2;
+  f.type="lowpass";f.frequency.value=Math.min(3200,freq*8);
+  const p=peak||0.5;
+  g.gain.setValueAtTime(0.0001,t);
+  g.gain.exponentialRampToValueAtTime(p,t+0.015);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+(dur||1.6));
+  const g2=ac.createGain();g2.gain.value=0.25;
+  osc.connect(f);osc2.connect(g2);g2.connect(f);f.connect(g);g.connect(master);
+  osc.start(t);osc2.start(t);osc.stop(t+(dur||1.6)+0.05);osc2.stop(t+(dur||1.6)+0.05);
+  liveNodes.push(osc,osc2);
+  osc.onended=()=>{liveNodes=liveNodes.filter(n=>n!==osc&&n!==osc2);};
+}
+function stopAllSound(){liveNodes.forEach(n=>{try{n.stop();}catch(e){}});liveNodes=[];}
+
+/* ---- tuning: standard E A D G B E, 6th string to 1st ---- */
+const STRINGS=[
+{n:6,note:"E",label:"low E",freq:82.41},
+{n:5,note:"A",label:"A",freq:110.00},
+{n:4,note:"D",label:"D",freq:146.83},
+{n:3,note:"G",label:"G",freq:196.00},
+{n:2,note:"B",label:"B",freq:246.94},
+{n:1,note:"E",label:"high E",freq:329.63}];
+function playString(i){
+  const s=STRINGS[i];playTone(s.freq,0,2.2,0.55);
+  $("#tuneMsg").textContent="Reference tone: "+s.n+(s.n===1?"st":s.n===2?"nd":s.n===3?"rd":"th")+" string — "+s.label+" ("+s.freq.toFixed(2)+" Hz). Pluck your string and match the pitch by ear. This app cannot hear your guitar.";
+}
+$("#stringRow").innerHTML=STRINGS.map((s,i)=>"<button class='tile' data-string='"+i+"'><b>"+s.n+" · "+s.note+"</b><span>"+s.label+" string<br>"+s.freq.toFixed(2)+" Hz — tap to hear</span></button>").join("");
+$$("#stringRow [data-string]").forEach(b=>b.addEventListener("click",()=>playString(+b.dataset.string)));
+$("#playAllStrings").addEventListener("click",()=>{
+  STRINGS.forEach((s,i)=>playTone(s.freq,i*0.85,1.8,0.5));
+  $("#tuneMsg").textContent="Playing all six reference tones, 6th string (low E) to 1st string (high E). Tune each string as its tone plays.";
+});
+$("#stopSound").addEventListener("click",()=>{stopAllSound();$("#tuneMsg").textContent="Sound stopped.";});
+
+/* ---- chords: frets/fingers run 6th string to 1st; -1 = do not strum ---- */
+const CHORDS=[
+{name:"Em",full:"E minor",frets:[0,2,2,0,0,0],fingers:[0,2,3,0,0,0],tip:"The friendliest first chord: middle finger on the 5th string fret 2, ring finger on the 4th string fret 2. Strum all six strings."},
+{name:"E",full:"E major",frets:[0,2,2,1,0,0],fingers:[0,2,3,1,0,0],tip:"Like Em plus your index finger on the 3rd string fret 1. Strum all six strings — big and bright."},
+{name:"Am",full:"A minor",frets:[-1,0,2,2,1,0],fingers:[0,0,2,3,1,0],tip:"Same finger shape as E, shifted one string toward the floor. Start your strum from the 5th string — skip the thick low E."},
+{name:"A",full:"A major",frets:[-1,0,2,2,2,0],fingers:[0,0,1,2,3,0],tip:"Three fingers crowded on fret 2: index on the 4th, middle on the 3rd, ring on the 2nd string. Let the 1st string ring open."},
+{name:"D",full:"D major",frets:[-1,-1,0,2,3,2],fingers:[0,0,0,1,3,2],tip:"A small triangle on the thin strings: index 3rd string fret 2, ring 2nd string fret 3, middle 1st string fret 2. Strum from the 4th string down."},
+{name:"G",full:"G major",frets:[3,2,0,0,0,3],fingers:[2,1,0,0,0,3],tip:"Middle finger 6th string fret 3, index 5th string fret 2, ring 1st string fret 3. Strum all six strings."},
+{name:"C",full:"C major",frets:[-1,3,2,0,1,0],fingers:[0,3,2,0,1,0],tip:"Ring finger 5th string fret 3, middle 4th string fret 2, index 2nd string fret 1. Arch your fingers so the open 3rd and 1st strings ring."},
+{name:"Dm",full:"D minor",frets:[-1,-1,0,2,3,1],fingers:[0,0,0,2,3,1],tip:"Like D but moodier: index 1st string fret 1, middle 3rd string fret 2, ring 2nd string fret 3. Strum from the 4th string down."}];
+function chordFreqs(c){
+  return c.frets.map((f,i)=>f<0?null:STRINGS[i].freq*Math.pow(2,f/12));
+}
+function chordSVG(c){
+  const x0=18,dx=17,y0=30,dy=26,rows=4;let s="";
+  s+="<svg viewBox='0 0 120 150' role='img' aria-label='"+c.name+" chord diagram'>";
+  c.frets.forEach((f,i)=>{const x=x0+i*dx;
+    s+="<text x='"+x+"' y='18' text-anchor='middle' fill='"+(f<0?"#f87171":"#34d399")+"' font-size='14' font-weight='bold'>"+(f<0?"✕":f===0?"○":"")+"</text>";});
+  s+="<rect x='"+(x0-4)+"' y='"+(y0-4)+"' width='"+(dx*5+8)+"' height='6' fill='#f5ead2'/>";
+  for(let r=0;r<=rows;r++){const y=y0+r*dy;
+    s+="<line x1='"+x0+"' y1='"+y+"' x2='"+(x0+dx*5)+"' y2='"+y+"' stroke='#c9a86a' stroke-width='1.4'/>";}
+  for(let i=0;i<6;i++){const x=x0+i*dx;
+    s+="<line x1='"+x+"' y1='"+y0+"' x2='"+x+"' y2='"+(y0+rows*dy)+"' stroke='#e8dcc0' stroke-width='"+(2.6-i*0.3)+"'/>";}
+  c.frets.forEach((f,i)=>{if(f>0){const x=x0+i*dx,y=y0+(f-0.5)*dy;
+    s+="<circle cx='"+x+"' cy='"+y+"' r='10' fill='#f5b04c' stroke='#92400e' stroke-width='1.5'/>";
+    s+="<text x='"+x+"' y='"+(y+4)+"' text-anchor='middle' fill='#331c02' font-size='11' font-weight='bold'>"+c.fingers[i]+"</text>";}});
+  s+="<text x='60' y='146' text-anchor='middle' fill='#e8cfab' font-size='10'>6th → 1st string</text></svg>";
+  return s;
+}
+let currentChord=0;
+function playChord(i,up,delay0){
+  const freqs=chordFreqs(CHORDS[i]).filter(f=>f!==null);
+  const order=up?[...freqs].reverse():freqs;
+  order.forEach((f,j)=>playTone(f,(delay0||0)+j*0.07,1.7,0.42));
+}
+function showChord(i){
+  currentChord=i;const c=CHORDS[i];
+  $$("#chordGrid .chordcard").forEach((t,j)=>t.classList.toggle("on",j===i));
+  const shape=c.frets.map(f=>f<0?"x":f).join(" ");
+  $("#chordDetail").innerHTML="<h3>"+c.name+" — "+c.full+"</h3><div class='row' style='align-items:flex-start'>"+
+    "<div style='width:130px'>"+chordSVG(c)+"</div><div style='flex:1;min-width:200px'><p>"+c.tip+"</p>"+
+    "<p class='muted'>Frets (6th → 1st string): <b>"+shape+"</b> · x = don't strum that string.</p>"+
+    "<div class='row'><button class='act' id='hearChord'>▶ Hear it strummed</button>"+
+    "<button class='ghost' id='hearChordUp'>Hear up-strum</button></div>"+
+    "<p class='muted' id='chordMsg'></p></div></div>";
+  $("#hearChord").addEventListener("click",()=>{playChord(i,false,0);
+    $("#chordMsg").textContent="Synthesised "+c.name+" strum (down). Now form the chord and strum your guitar — do the notes match?";});
+  $("#hearChordUp").addEventListener("click",()=>{playChord(i,true,0);
+    $("#chordMsg").textContent="Synthesised "+c.name+" up-strum — thin strings first.";});
+}
+$("#chordGrid").innerHTML=CHORDS.map((c,i)=>"<button class='chordcard' data-chord='"+i+"'><b>"+c.name+"</b><span>"+c.full+"</span>"+chordSVG(c)+"</button>").join("");
+$$("#chordGrid [data-chord]").forEach(b=>b.addEventListener("click",()=>showChord(+b.dataset.chord)));
+showChord(0);
+
+/* ---- strumming patterns ---- */
+const PATTERNS=[
+{name:"1 · Steady downs",level:"First pattern",beats:["D","D","D","D"],counts:["1","2","3","4"],
+ body:"One down-strum on every beat. Perfect for your first chord changes — change chords on beat 1."},
+{name:"2 · Down-up eighths",level:"Everyday groove",beats:["D","U","D","U","D","U","D","U"],counts:["1","&","2","&","3","&","4","&"],
+ body:"Down on the numbers, up on the “&”s. Keep the hand swinging like a pendulum and brush the strings each pass."},
+{name:"3 · Folk pattern",level:"Campfire favourite",beats:["D","D","U","–","U","D","U"],counts:["1","2","&","3","&","4","&"],
+ body:"The classic D D U – U D U. On beat 3 your hand swings down but misses the strings — that gap is what makes it groove."},
+{name:"4 · Waltz (3/4)",level:"Three-time",beats:["D","U","U","D","U","U"],counts:["1","2","3","1","2","3"],
+ body:"For songs in 3/4 time: a fuller down-strum on beat 1, then two lighter up-strums. Count “1-2-3, 1-2-3.”"}];
+function playPattern(i){
+  const p=PATTERNS[i],bpm=+$("#bpmRange").value;
+  const eighth=60/bpm/2,step=(p.beats.length>6||i===2)?eighth:60/bpm;
+  p.beats.forEach((b,j)=>{if(b!=="–")playChord(0,b==="U",j*step);});
+  $("#patternMsg").textContent="Playing “"+p.name+"” on a synthesised Em chord at "+bpm+" BPM. Strum along on your guitar and count out loud.";
+}
+$("#patternList").innerHTML=PATTERNS.map((p,i)=>
+ "<div class='detail'><h3>"+p.name+" <span class='muted' style='font-size:13px'>· "+p.level+"</span></h3><p>"+p.body+"</p>"+
+ "<div class='beats'>"+p.beats.map((b,j)=>"<div class='beat"+(b==="–"?" miss":"")+"'><b>"+b+"</b><span>"+p.counts[j]+"</span></div>").join("")+"</div>"+
+ "<button class='act' data-pattern='"+i+"'>▶ Hear pattern</button></div>").join("");
+$$("#patternList [data-pattern]").forEach(b=>b.addEventListener("click",()=>playPattern(+b.dataset.pattern)));
+
+/* ---- metronome ---- */
+let metroTimer=null,metroBeat=0;
+function metroClick(accent){
+  const ac=ensureAudio();if(!ac)return;
+  const t=ac.currentTime,osc=ac.createOscillator(),g=ac.createGain();
+  osc.type="sine";osc.frequency.value=accent?1568:1046;
+  g.gain.setValueAtTime(0.5,t);g.gain.exponentialRampToValueAtTime(0.0001,t+0.07);
+  osc.connect(g);g.connect(master);osc.start(t);osc.stop(t+0.09);
+}
+function metroTick(){
+  const perBar=+$("#beatsPerBar").value;
+  metroBeat=metroBeat%perBar+1;
+  metroClick(metroBeat===1);
+  const dot=$("#beatDot");dot.classList.add("flash");
+  setTimeout(()=>dot.classList.remove("flash"),110);
+  $("#beatLabel").textContent="Beat "+metroBeat+" of "+perBar+" · "+$("#bpmRange").value+" BPM";
+}
+function startMetronome(){
+  ensureAudio();metroBeat=0;metroTick();
+  metroTimer=setInterval(metroTick,60000/+$("#bpmRange").value);
+  $("#metroToggle").textContent="⏹ Stop metronome";
+  $("#metroMsg").textContent="Metronome running at "+$("#bpmRange").value+" BPM. Beat 1 of each bar is the higher click.";
+}
+function stopMetronome(){
+  clearInterval(metroTimer);metroTimer=null;
+  $("#metroToggle").textContent="▶ Start metronome";
+  $("#beatLabel").textContent="Metronome stopped";
+  $("#metroMsg").textContent="Metronome stopped. Start slow, speed up only when it is clean.";
+}
+$("#metroToggle").addEventListener("click",()=>{metroTimer?stopMetronome():startMetronome();});
+function setBpm(v){
+  v=Math.max(40,Math.min(160,Math.round(v)));
+  $("#bpmRange").value=v;$("#bpmVal").textContent=v+" BPM";
+  if(metroTimer){clearInterval(metroTimer);metroTimer=setInterval(metroTick,60000/v);}
+}
+$("#bpmRange").addEventListener("input",e=>setBpm(+e.target.value));
+$$("[data-bpm]").forEach(b=>b.addEventListener("click",()=>setBpm(+b.dataset.bpm)));
+$("#beatsPerBar").addEventListener("change",()=>{metroBeat=0;
+  $("#metroMsg").textContent="Now "+$("#beatsPerBar").value+" beats per bar — beat 1 is accented.";});
+let tapTimes=[];
+$("#tapTempo").addEventListener("click",()=>{
+  const now=performance.now();
+  tapTimes=tapTimes.filter(t=>now-t<2500);tapTimes.push(now);
+  if(tapTimes.length>1){
+    const gaps=[];for(let i=1;i<tapTimes.length;i++)gaps.push(tapTimes[i]-tapTimes[i-1]);
+    const avg=gaps.reduce((a,b)=>a+b,0)/gaps.length;
+    setBpm(60000/avg);
+    $("#metroMsg").textContent="Tap tempo set to "+$("#bpmRange").value+" BPM. Keep tapping to refine it.";
+  }else{$("#metroMsg").textContent="Tap the button in time with the beat you want…";}
+});
+
+/* ---- practice timer ---- */
+let timerTotal=600,timerLeft=600,timerInt=null;
+function fmtTime(s){return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
+function drawTimer(){
+  $("#timerDisplay").textContent=fmtTime(timerLeft);
+  $("#timerBar").style.width=(timerTotal?100*(1-timerLeft/timerTotal):0)+"%";
+}
+function stopTimer(msg){
+  clearInterval(timerInt);timerInt=null;
+  $("#timerToggle").textContent="▶ Start timer";
+  if(msg)$("#timerMsg").textContent=msg;
+}
+$("#timerToggle").addEventListener("click",()=>{
+  if(timerInt){stopTimer("Timer paused at "+fmtTime(timerLeft)+". Press start to resume.");return;}
+  if(timerLeft<=0)timerLeft=timerTotal;
+  $("#timerToggle").textContent="⏸ Pause timer";
+  $("#timerMsg").textContent="Timer running — just play. It will chime at the end.";
+  timerInt=setInterval(()=>{
+    timerLeft--;drawTimer();
+    if(timerLeft<=0){stopTimer("Time! Session complete — log it below while it is fresh.");
+      playTone(880,0,0.7,0.4);playTone(1174.66,0.25,0.9,0.4);}
+  },1000);
+});
+$("#timerReset").addEventListener("click",()=>{stopTimer();timerLeft=timerTotal;drawTimer();
+  $("#timerMsg").textContent="Timer reset to "+fmtTime(timerTotal)+".";});
+$$("[data-mins]").forEach(b=>b.addEventListener("click",()=>{
+  stopTimer();timerTotal=+b.dataset.mins*60;timerLeft=timerTotal;drawTimer();
+  $("#timerMsg").textContent=b.dataset.mins+"-minute session ready. Press start when your guitar is in hand.";
+}));
+drawTimer();
+
+/* ---- chord-change drill ---- */
+let drillCount=0,drillLeft=60,drillInt=null,drillBest=0;
+$("#drillA").innerHTML=CHORDS.map((c,i)=>"<option value='"+i+"'>"+c.name+"</option>").join("");
+$("#drillB").innerHTML=CHORDS.map((c,i)=>"<option value='"+i+"'"+(i===2?" selected":"")+">"+c.name+"</option>").join("");
+function drillPair(){return CHORDS[+$("#drillA").value].name+" ↔ "+CHORDS[+$("#drillB").value].name;}
+$("#drillStart").addEventListener("click",()=>{
+  if(drillInt)return;
+  if($("#drillA").value===$("#drillB").value){
+    $("#drillMsg").textContent="Pick two different chords for the drill.";return;}
+  drillCount=0;drillLeft=60;
+  $("#drillCount").textContent="0";$("#drillTime").textContent="60";
+  $("#drillMsg").textContent="Go! Swap "+drillPair()+" and tap +1 for each clean change.";
+  drillInt=setInterval(()=>{
+    drillLeft--;$("#drillTime").textContent=drillLeft;
+    if(drillLeft<=0){clearInterval(drillInt);drillInt=null;
+      if(drillCount>drillBest){drillBest=drillCount;$("#drillBest").textContent=drillBest;}
+      $("#drillMsg").textContent="Time! "+drillCount+" clean "+drillPair()+" changes in 60 seconds. Rest your hand, then log the session.";
+      playTone(880,0,0.6,0.35);}
+  },1000);
+});
+$("#drillTap").addEventListener("click",()=>{
+  drillCount++;$("#drillCount").textContent=drillCount;
+  if(!drillInt)$("#drillMsg").textContent=drillCount+" changes counted. Press Start for a timed 60-second drill.";
+});
+$("#drillReset").addEventListener("click",()=>{
+  drillCount=0;$("#drillCount").textContent="0";
+  if(!drillInt){drillLeft=60;$("#drillTime").textContent="60";}
+  $("#drillMsg").textContent="Count reset. "+drillPair()+" ready when you are.";
+});
+[$("#drillA"),$("#drillB")].forEach(sel=>sel.addEventListener("change",()=>{
+  $("#drillMsg").textContent="Drill pair: "+drillPair()+". Press start when ready.";}));
+
+/* ---- session checklist ---- */
+const CHECKS=["Tune up (E A D G B E)","Warm up: slow clean chord shapes","Chord-change drill (one pair, 60 seconds)","Strumming pattern with the metronome","Play a song or chord loop you enjoy","Cool down: gentle stretches, wipe strings, log it"];
+$("#checkList").innerHTML=CHECKS.map((c,i)=>"<label class='checkitem'><input type='checkbox' data-check='"+i+"'><span>"+c+"</span></label>").join("");
+function drawChecklist(){
+  const done=$$("#checkList [data-check]").filter(x=>x.checked).length;
+  $("#checkBar").style.width=(100*done/CHECKS.length)+"%";
+  $("#checkMsg").textContent=done+" of "+CHECKS.length+" done."+(done===CHECKS.length?" Full session — nicely done! Log it below.":"");
+}
+$$("#checkList [data-check]").forEach(x=>x.addEventListener("change",drawChecklist));
+$("#checkReset").addEventListener("click",()=>{
+  $$("#checkList [data-check]").forEach(x=>x.checked=false);drawChecklist();
+  $("#checkMsg").textContent="Checklist cleared for your next session.";});
+drawChecklist();
+
+/* ---- practice log (localStorage only) ---- */
+const LOG_KEY="xgo-guitar-basics-log";
+function loadLog(){try{return JSON.parse(localStorage.getItem(LOG_KEY))||[];}catch(e){return[];}}
+function saveLog(l){localStorage.setItem(LOG_KEY,JSON.stringify(l));}
+function renderLog(){
+  const l=loadLog();
+  $("#logTotal").textContent=l.length;
+  $("#logMinutes").textContent=l.reduce((a,e)=>a+(+e.mins||0),0);
+  const weekAgo=Date.now()-7*864e5;
+  $("#logWeek").textContent=l.filter(e=>new Date(e.date).getTime()>=weekAgo)
+    .reduce((a,e)=>a+(+e.mins||0),0);
+  $("#logList").innerHTML=l.length?l.map((e,i)=>
+    "<div class='logitem'><b>"+esc(e.date)+"</b> · "+esc(e.mins)+" min · "+esc(e.focus)+
+    (e.notes?"<br><span class='muted'>"+esc(e.notes)+"</span>":"")+
+    "<br><button class='ghost' data-del='"+i+"' style='margin-top:6px;padding:7px 11px'>Delete</button></div>").join("")
+    :"<p class='muted'>No sessions logged yet. Your first 10 minutes counts — add it above.</p>";
+  $$("#logList [data-del]").forEach(b=>b.addEventListener("click",()=>{
+    const entries=loadLog();entries.splice(+b.dataset.del,1);saveLog(entries);renderLog();
+    $("#logMsg").textContent="Entry deleted.";}));
+}
+$("#logAdd").addEventListener("click",()=>{
+  const mins=+$("#logMins").value;
+  if(!mins||mins<1){$("#logMsg").textContent="Add how many minutes you practised first.";return;}
+  const l=loadLog();
+  l.unshift({date:$("#logDate").value||new Date().toISOString().slice(0,10),
+    mins:mins,focus:$("#logFocus").value,notes:$("#logNotes").value.trim()});
+  saveLog(l);renderLog();$("#logMins").value="";$("#logNotes").value="";
+  $("#logMsg").textContent="Saved in this browser only. Keep the streak going!";
+});
+$("#logExport").addEventListener("click",()=>{
+  const blob=new Blob([JSON.stringify(loadLog(),null,2)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);
+  a.download="xgo-guitar-basics-log.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+  $("#logMsg").textContent="Exported JSON file.";});
+$("#logCopy").addEventListener("click",async()=>{
+  const text=loadLog().map(e=>e.date+" — "+e.mins+" min · "+e.focus+(e.notes?": "+e.notes:"")).join("\n")||"No sessions yet.";
+  try{await navigator.clipboard.writeText(text);$("#logMsg").textContent="Log copied to clipboard.";}
+  catch(e){$("#logMsg").textContent="Copy not available in this browser — use Export JSON.";}});
+$("#logClear").addEventListener("click",()=>{
+  if(!loadLog().length){$("#logMsg").textContent="Log is already empty.";return;}
+  saveLog([]);renderLog();$("#logMsg").textContent="All entries cleared from this browser.";});
+$("#logDate").value=new Date().toISOString().slice(0,10);renderLog();
+
+/* ---- quiz ---- */
+const QUIZ=[
+{q:"What is standard guitar tuning, thickest string to thinnest?",a:["E A D G B E","E B G D A E","A D G B E A"],c:0,why:"Standard tuning is E A D G B E — “Eddie Ate Dynamite, Good Bye Eddie.”"},
+{q:"Which string is the 1st string?",a:["The thickest, low E","The thinnest, high E","The middle G string"],c:1,why:"Strings are numbered thinnest first: 1st string is high E, 6th string is low E."},
+{q:"On a chord diagram, what does ✕ above a string mean?",a:["Play it extra loud","Press it at the last fret","Don't strum that string"],c:2,why:"✕ means skip that string; ○ means play it open."},
+{q:"Where should your fingertip press for the cleanest note?",a:["Right on top of the fret wire","Just behind the fret wire","Halfway between two frets, lightly"],c:1,why:"Just behind the fret gives a clean note with the least pressure."},
+{q:"In strumming notation, what does U mean?",a:["Up-strum","Use a pick","Unmute"],c:0,why:"D is a down-strum and U is an up-strum; – means swing but miss the strings."},
+{q:"Your string sounds sharp compared with the reference tone. Best approach?",a:["Keep tightening until it matches","Loosen below the note, then tune up to it","Ignore it, sharp is fine"],c:1,why:"Always tune up to the note — loosen below pitch first, then tighten up. It holds tuning better."},
+{q:"What is normal in your first week of playing?",a:["Fingertip tenderness while calluses form","Numbness in your whole hand","Sharp joint pain"],c:0,why:"Fingertip tenderness is normal early on. Pain, numbness or tingling means stop and rest."},
+{q:"Can this app hear your guitar and check your tuning?",a:["Yes, through the microphone","Only on the chords page","No — it only plays synthesised reference tones"],c:2,why:"No microphone access at all. You compare pitches by ear; a clip-on tuner is more precise."}];
+let quizAnswered=0,quizRight=0;
+function renderQuiz(){
+  quizAnswered=0;quizRight=0;
+  $("#quizScore").textContent="Score: 0 / "+QUIZ.length;
+  $("#quizBox").innerHTML=QUIZ.map((item,i)=>
+    "<div class='detail'><h3>Q"+(i+1)+". "+item.q+"</h3>"+
+    item.a.map((opt,j)=>"<button class='ghost' data-quiz='"+i+"' data-opt='"+j+"' style='display:block;width:100%;text-align:left;margin-bottom:8px'>"+opt+"</button>").join("")+
+    "<p class='muted' id='quizWhy"+i+"'></p></div>").join("");
+  $$("#quizBox [data-quiz]").forEach(b=>b.addEventListener("click",()=>{
+    const i=+b.dataset.quiz,j=+b.dataset.opt,item=QUIZ[i];
+    if($("#quizWhy"+i).textContent)return;
+    quizAnswered++;
+    if(j===item.c){quizRight++;b.classList.add("on");
+      $("#quizWhy"+i).textContent="✅ Correct. "+item.why;}
+    else{b.style.borderColor="#f87171";b.style.color="#f87171";
+      $("#quizWhy"+i).textContent="Not quite — the answer is “"+item.a[item.c]+"”. "+item.why;}
+    $("#quizScore").textContent="Score: "+quizRight+" / "+QUIZ.length+
+      (quizAnswered===QUIZ.length?(quizRight===QUIZ.length?" — perfect, rock on! 🎸":" — done! Revisit the pages above and try again."):"");
+  }));
+}
+$("#quizRestart").addEventListener("click",renderQuiz);
+renderQuiz();
+</script></body></html>
